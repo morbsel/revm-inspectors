@@ -90,6 +90,9 @@ impl MuxInspector {
                 GethDebugBuiltInTracerType::MuxTracer => {
                     return Err(Error::UnexpectedConfig(tracer_type));
                 }
+                GethDebugBuiltInTracerType::Erc7562Tracer => {
+                    return Err(Error::UnexpectedConfig(tracer_type));
+                }
             }
         }
 
